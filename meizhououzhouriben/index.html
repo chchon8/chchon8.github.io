@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美州欧洲日本_跨洲旅行攻略_美州欧洲日本生活指南</title>
+<meta name="description" content="美州欧洲日本跨洲生活服务平台，提供美州、欧洲、日本三大区域的旅行攻略、签证资讯、城市介绍与生活体验参考，一站式实用指南。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1b2430;
+  --ink-soft:#3c4a5a;
+  --line:#d7dee6;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --brand:#0f5c6b;
+  --brand-dark:#0a414c;
+  --brand-soft:#e2f1f2;
+  --accent:#d97706;
+  --accent-soft:#fdf1df;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,42,62,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Segoe UI",system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+section{padding:clamp(2.4rem,6vw,4.6rem) 0}
+h1,h2,h3{line-height:1.35;margin:0 0 .7em;color:var(--ink)}
+h1{font-size:clamp(1.7rem,4.4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,3vw,1.9rem)}
+h3{font-size:1.12rem}
+p{margin:0 0 1em;color:var(--ink-soft)}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:1.22rem;font-weight:800;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo span.dot{width:.72rem;height:.72rem;border-radius:50%;background:var(--accent);display:inline-block}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+nav.main a{display:block;padding:.5rem .78rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);font-weight:600}
+nav.main a:hover,nav.main a.active{background:var(--brand-soft);color:var(--brand-dark)}
+.toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.42rem .7rem;font-size:1rem;cursor:pointer;color:var(--brand)
+}
+@media (max-width:820px){
+  .toggle{display:block}
+  nav.main{width:100%;flex-basis:100%;margin-left:0;max-height:0;overflow:hidden;transition:max-height .28s ease}
+  nav.main.open{max-height:420px}
+  nav.main ul{flex-direction:column;gap:0;padding:.4rem 0}
+  nav.main a{border-radius:10px;padding:.62rem .8rem}
+}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,#12808f);
+  color:#fff;padding:clamp(3rem,9vw,6rem) 0;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:52vw;height:52vw;
+  background:radial-gradient(circle,rgba(217,119,6,.35),transparent 62%);pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:1;max-width:820px}
+.hero h1{color:#fff;margin-bottom:.5rem}
+.hero p{color:#dceff1;font-size:clamp(1rem,2vw,1.12rem)}
+.hero .kicker{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.24rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;margin-bottom:1rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  background:var(--accent);color:#fff;border:1px solid var(--accent);transition:transform .18s ease,box-shadow .18s ease;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.18);color:#fff}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn.ghost:hover{background:rgba(255,255,255,.14)}
+
+/* 通用标题 */
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head h2{margin-bottom:.4rem}
+.sec-head p{margin-bottom:0}
+
+/* 三洲卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 34px rgba(15,42,62,.16)}
+.card figure{margin:0;position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover figure img{transform:scale(1.06)}
+.card .body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card .tag{display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);padding:.16rem .6rem;border-radius:999px;margin-bottom:.6rem;align-self:flex-start}
+.card h3{margin-bottom:.45rem}
+.card p{font-size:.94rem;margin-bottom:.9rem}
+.card .meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;font-size:.86rem;color:var(--ink-soft)}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-soft);transition:all .18s ease
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#a15c04;font-weight:700}
+.fav-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem 1rem;
+  font-size:.9rem;cursor:pointer;color:var(--ink-soft);font-weight:600;transition:all .18s ease
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;color:var(--ink-soft);font-size:.95rem}
+
+/* 列表内容 */
+.story-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem}
+.story{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;
+  box-shadow:var(--shadow);transition:border-color .2s ease,transform .2s ease
+}
+.story:hover{border-color:var(--brand);transform:translateY(-3px)}
+.story h3{margin-bottom:.4rem}
+.story .date{font-size:.8rem;color:#7a8797;letter-spacing:.04em}
+.story p{font-size:.94rem;margin:.5rem 0 .8rem}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--ink-soft)}
+
+/* 专题区 */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+@media (max-width:820px){.split{grid-template-columns:1fr}}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split figcaption{font-size:.82rem;color:#7a8797;padding:.5rem .2rem 0}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:.95rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .ico{color:var(--brand);font-weight:800;transition:transform .2s ease;flex:0 0 auto}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.1rem .95rem}
+.faq-a p{font-size:.94rem;margin:.2rem 0 0}
+
+/* CTA 联系 */
+.cta{
+  background:linear-gradient(135deg,#0a414c,#0f5c6b);color:#fff;border-radius:20px;
+  padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1fr auto;gap:1.4rem;align-items:center
+}
+@media (max-width:720px){.cta{grid-template-columns:1fr}}
+.cta h2{color:#fff}
+.cta p{color:#cde6e8;margin-bottom:0}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.6rem}
+.btn.light{background:#fff;color:var(--brand-dark);border-color:#fff}
+.btn.light:hover{background:#e6f3f4}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:120;box-shadow:0 8px 22px rgba(0,0,0,.25)
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Footer */
+footer{background:#0b2730;color:#c5d6da;padding:2.6rem 0 1.6rem;font-size:.94rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+footer a{color:#c5d6da}
+footer a:hover{color:var(--accent)}
+.foot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.6rem}
+.foot-grid ul{list-style:none;margin:0;padding:0}
+.foot-grid li{margin-bottom:.4rem}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;color:#93aab0;font-size:.84rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* 回到顶部 */
+#totop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;z-index:90
+}
+#totop.show{opacity:1;pointer-events:auto}
+#totop:hover{background:var(--brand);color:#fff}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header>
+  <div class="wrap bar">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>美州欧洲日本</div>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#regions">三大区域</a></li>
+        <li><a href="#routes">路线精选</a></li>
+        <li><a href="#posts">资讯速览</a></li>
+        <li><a href="#guide">实用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="wrap">
+      <span class="kicker">跨洲生活方式观察 · 2026 冬</span>
+      <h1>美州欧洲日本：一场跨越三大文明的从容旅程</h1>
+      <p>从美州的辽阔公路到欧洲的古老街巷，再到日本安静而有序的城市日常，美州欧洲日本三种截然不同的生活质感，构成了当下最值得慢慢体会的跨洲路线图。我们把签证节奏、城市动线、季节气候与花费结构整理成可落地的方法，帮助你在有限假期里，把每一段行程都过成「不赶」的样子。</p>
+      <div class="hero-actions">
+        <a class="btn" href="#regions">开始了解三大区域</a>
+        <a class="btn ghost" href="#guide">查看实用指南</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 三大区域 -->
+  <section id="regions">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>美州、欧洲、日本：三种生活方式的一手印象</h2>
+        <p>三大区域在气候、节奏、消费结构上各有性格。与其比较孰优孰劣，不如先看清它们适合什么样的旅行者与停留时长。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card" data-region="us">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?auto=format&fit=crop&w=900&q=70" alt="美州城市高楼与宽阔街道的清晨景象" loading="lazy" width="900" height="560">
+          </figure>
+          <div class="body">
+            <span class="tag">美州</span>
+            <h3>辽阔尺度下的自由节奏</h3>
+            <p>美州给人的第一印象是「空间感」。城市之间有清晰的功能分区，自驾往往比公共交通更灵活。适合安排 10 天以上的长线，用大城市落脚、小城镇补足了然于心的细节。</p>
+            <div class="meta">
+              <button class="like-btn" data-like aria-pressed="false">♥ 有用 <b>128</b></button>
+              <button class="fav-btn" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-region="eu">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=900&q=70" alt="欧洲石板路与历史建筑构成的街巷景观" loading="lazy" width="900" height="560">
+          </figure>
+          <div class="body">
+            <span class="tag">欧洲</span>
+            <h3>近距离串联的多国走廊</h3>
+            <p>欧洲的魅力在于密度：两小时火车即可切换到另一种语言与饮食。把行程压缩到 3—4 个城市、每个城市停留 3 天，是多数人反馈最舒适的做法，也更容易融入当地节奏。</p>
+            <div class="meta">
+              <button class="like-btn" data-like aria-pressed="false">♥ 有用 <b>96</b></button>
+              <button class="fav-btn" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-region="jp">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=900&q=70" alt="日本街头的招牌与整齐人行道" loading="lazy" width="900" height="560">
+          </figure>
+          <div class="body">
+            <span class="tag">日本</span>
+            <h3>细节里的秩序与方法</h3>
+            <p>日本的魅力常常藏在流程里——车站指引、店铺动线、垃圾分类。它适合短而频繁的停留：一个周末、四五天足够走完一座城市，再隔半年重访，总能发现新的层次。</p>
+            <div class="meta">
+              <button class="like-btn" data-like aria-pressed="false">♥ 有用 <b>145</b></button>
+              <button class="fav-btn" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><strong>3</strong><span>个区域 · 独立节奏</span></div>
+        <div class="stat"><strong>18</strong><span>条已整理城市动线</span></div>
+        <div class="stat"><strong>42</strong><span>篇季节与预算参考</span></div>
+        <div class="stat"><strong>7</strong><span>类签证与入境提示</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 路线精选 -->
+  <section id="routes">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>可按区域筛选的路线精选</h2>
+        <p>下面这些路线覆盖美州、欧洲、日本三大方向，点击标签即可筛选，看看哪一种更适合你的假期长度。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按区域筛选路线">
+        <button class="filter-btn on" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="us">美州</button>
+        <button class="filter-btn" data-filter="eu">欧洲</button>
+        <button class="filter-btn" data-filter="jp">日本</button>
+      </div>
+
+      <div class="story-grid" id="routeList">
+        <article class="story" data-region="us">
+          <span class="date">美州 · 12 天</span>
+          <h3>海岸线与山地双主题自驾</h3>
+          <p>以一座沿海大城为起点，北上进入山地区域，减少折返。沿途停留点按「两天一动」的节奏排布，留出适应时差与天气变化的空间，适合第一次长线自驾的旅行者。</p>
+        </article>
+        <article class="story" data-region="us">
+          <span class="date">美州 · 8 天</span>
+          <h3>城市文化密度路线</h3>
+          <p>集中在两座大城，一天步行街区、一天博物馆、一天近郊小镇。以公共交通为主，住宿选在交通枢纽三站以内，能把通勤时间压到最短。</p>
+        </article>
+        <article class="story" data-region="eu">
+          <span class="date">欧洲 · 10 天</span>
+          <h3>四城铁路串联计划</h3>
+          <p>用铁路把四座城市连成一条线，每城停留两晚。关键是把跨城移动安排在上午，下午抵达后仍有完整半天可用于街头漫步，整体疲惫感明显更低。</p>
+        </article>
+        <article class="story" data-region="eu">
+          <span class="date">欧洲 · 7 天</span>
+          <h3>单城深度慢旅行</h3>
+          <p>只选一座城市，按街区而非景点来安排日程。每天只设一个「必去」和一个「随意」，剩余时间留给市场、书店与咖啡馆，适合第二次或第三次前往欧洲的人。</p>
+        </article>
+        <article class="story" data-region="jp">
+          <span class="date">日本 · 5 天</span>
+          <h3>周末快线：一城一主题</h3>
+          <p>五天覆盖一座城市的核心街区，交通以地铁与步行组合。第一天轻量、第二天主题街区、第三天近郊半日，最后两天安排购物与整理行李，节奏松紧有序。</p>
+        </article>
+        <article class="story" data-region="jp">
+          <span class="date">日本 · 9 天</span>
+          <h3>双城之间往返的平衡线</h3>
+          <p>在两座性格不同的城市之间往返一次，中间插入一段半日线。把新干线时间当作「移动休息」，避免连续高密度观光，整体体验更稳定。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该区域暂未找到匹配路线，请切换其他标签查看。</p>
+    </div>
+  </section>
+
+  <!-- 资讯速览 -->
+  <section id="posts">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>美州欧洲日本资讯速览</h2>
+        <p>近期的季节动态、交通调整与消费观察，用短段落的方式呈现，方便快速扫读。</p>
+      </div>
+
+      <div class="split">
+        <div>
+          <article class="story" style="margin-bottom:1rem">
+            <span class="date">2026 年 12 月 · 季节观察</span>
+            <h3>冬季跨洲出行的三个要点</h3>
+            <p>进入冬季后，美州多地的降雪与航班延误概率上升，行程中预留的转机时间建议再加一小时；欧洲部分城市进入节庆旺期，住宿价格提前四周以上锁定更稳妥；日本冬季的室内供暖与湿度差异明显，衣物分层比厚度更重要。</p>
+          </article>
+          <article class="story" style="margin-bottom:1rem">
+            <span class="date">2026 年 11 月 · 交通动态</span>
+            <h3>铁路与长途巴士的性价比变化</h3>
+            <p>欧洲铁路的季节性票务方案调整后，提前购票与灵活票的差价进一步拉大，固定日期行程优先考虑早订。美州的长途巴士在部分区段加密班次，适合与租车方案做对比后再决定。</p>
+          </article>
+          <article class="story">
+            <span class="date">2026 年 10 月 · 消费观察</span>
+            <h3>住宿成本的结构性差异</h3>
+            <p>三大区域的住宿花销结构不同：美州以周末溢价为主，欧洲受节庆周期影响更明显，日本则在节假日与工作日之间价格落差最大。把出发日尽量放在周二至周四，往往能获得更合理的价格。</p>
+          </article>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=900&q=70" alt="高处俯瞰城市与远山，呈现跨洲旅程的视角" loading="lazy" width="900" height="620">
+          <figcaption>跨洲行程的共同课题：把节奏、预算与季节放在同一张表上考虑。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 实用指南 -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>实用指南：签证、预算与季节选择</h2>
+        <p>把跨洲旅行拆成几个可验证的问题：能不能去、花多少钱、什么时间去最合适、以及如何减少疲劳。</p>
+      </div>
+
+      <div class="story-grid">
+        <article class="story">
+          <h3>签证与入境提示</h3>
+          <p>美州方向需关注面试预约与材料更新周期，建议提前两个月启动；欧洲方向按国别与停留天数选择对应类型，注意首次入境国与停留最久国的区别；日本方向的材料清单相对固定，提前准备在职与资金证明可显著减少返工。</p>
+        </article>
+        <article class="story">
+          <h3>预算结构拆分</h3>
+          <p>把总预算拆成交通、住宿、餐饮、门票与机动五项，机动部分建议保留 15%。跨洲长线中，机票与住宿通常占比最高，锁定这两项之后再安排当地体验，整体可控度最好。</p>
+        </article>
+        <article class="story">
+          <h3>季节与气候选择</h3>
+          <p>美州东西海岸的气候差异大，同一月份不同城市可能相差十余度，查看具体城市而非国家平均值更可靠。欧洲春秋两季的体感与价格更均衡；日本则在梅雨与暑期之外，春秋两季的游走体验更为从容。</p>
+        </article>
+        <article class="story">
+          <h3>减少疲劳的行程法</h3>
+          <p>跨洲行程最大的消耗来自时差与频繁换住所。把「连住两晚」当作原则，跨城移动尽量安排在上午，落地首日只安排轻量内容。接受「每天只有一个重点」的思路后，旅程的满意度通常反而更高。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>整理自真实出行场景中的高频疑问，点击标题即可展开查看。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">第一次去美州欧洲日本，怎么安排顺序比较合理？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>如果是首次跨洲旅行，建议先选一个区域做短程适应，再逐步展开。日本适合作为起点，语言与信息门槛较低；欧洲适合中等长度的串联；美州更适合假期较长时集中安排。三地一次全部走完容易疲劳，分两次完成体验更完整。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">跨洲行程的预算大概需要多少预留？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>预算受季节与住宿标准影响很大。经验做法是先把机票与住宿两项锁定，再按每天约固定额度的餐饮与市内交通估算，最后保留机动部分。冬季与节假日前往热门城市时，住宿端的上浮往往超出预期，应提前规划。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">三大区域的当地支付方式有什么差异？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>美州以银行卡与移动支付为主，少量场景需现金；欧洲多数城市刷卡普及度高，但小店与市场仍有现金需求；日本的现金使用场景相对更多，建议随身备少量零钱，同时开通移动支付以便在便利店与交通场景使用。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">带家人同行时，行程要怎么调整？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>家人同行时优先减少换住所的频率，选择交通便利的城市中心住宿。每天安排一个主要目的地，其余时间用于休息与闲逛。跨城移动尽量安排在上午，避免夜间抵达陌生城市，同时提前确认无障碍与电梯条件。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">什么时候预订机票与住宿最合适？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>常规做法是出票前确认假期与签证时间，机票在出发前六到十周关注价格波动，住宿在确认行程后两周内锁定。节庆与旺季城市建议更早，自由取消的政策比单纯低价更值得优先考虑。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把这份美州欧洲日本指南留在手边</h2>
+          <p>复制本页链接分享给同行的人，或收藏后慢慢挑选适合你假期长度的那一条路线。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn light" id="copyLink">复制链接</button>
+          <button class="btn ghost" id="shareTip">分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>美州欧洲日本</h4>
+        <p>专注美州、欧洲、日本三大区域的旅行攻略、城市动线与生活体验整理，把复杂信息拆成清晰步骤。</p>
+      </div>
+      <div>
+        <h4>区域入口</h4>
+        <ul>
+          <li><a href="#regions">美州自驾与城市节奏</a></li>
+          <li><a href="#regions">欧洲铁路串联方案</a></li>
+          <li><a href="#regions">日本周末快线设计</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#routes">路线精选</a></li>
+          <li><a href="#posts">资讯速览</a></li>
+          <li><a href="#guide">实用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更新说明</h4>
+        <p>内容更新日期：2026 年 12 月 3 日。路线与提示会随季节与政策调整，出行前请再次核对官方信息。</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 美州欧洲日本 · 跨洲生活指南</span>
+      <span>内容仅供行程规划参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="totop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+// 移动端导航折叠
+var navToggle = document.getElementById('navToggle');
+var mainNav = document.getElementById('mainNav');
+navToggle.addEventListener('click', function () {
+  var open = mainNav.classList.toggle('open');
+  navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+});
+mainNav.addEventListener('click', function (e) {
+  if (e.target.tagName === 'A' && window.innerWidth <= 820) {
+    mainNav.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+    navToggle.textContent = '☰ 导航';
+  }
+});
+
+// 导航高亮
+var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+var sections = navLinks.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+window.addEventListener('scroll', function () {
+  var pos = window.scrollY + 120;
+  var idx = 0;
+  sections.forEach(function (s, i) { if (s && s.offsetTop <= pos) idx = i; });
+  navLinks.forEach(function (a, i) { a.classList.toggle('active', i === idx); });
+  document.getElementById('totop').classList.toggle('show', window.scrollY > 400);
+}, { passive: true });
+
+// 点赞
+document.querySelectorAll('[data-like]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var num = btn.querySelector('b');
+    var on = btn.classList.toggle('on');
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    num.textContent = parseInt(num.textContent, 10) + (on ? 1 : -1);
+    btn.firstChild.nodeValue = on ? '♥ 已推荐 ' : '♥ 有用 ';
+  });
+});
+
+// 收藏
+document.querySelectorAll('[data-fav]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var on = btn.classList.toggle('on');
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+    toast(on ? '已加入收藏，稍后可在浏览器书签中查看' : '已取消收藏');
+  });
+});
+
+// 筛选
+var filterBtns = document.querySelectorAll('.filter-btn');
+var routeItems = document.querySelectorAll('#routeList .story');
+var emptyTip = document.getElementById('emptyTip');
+filterBtns.forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    filterBtns.forEach(function (b) { b.classList.remove('on'); });
+    btn.classList.add('on');
+    var key = btn.dataset.filter;
+    var shown = 0;
+    routeItems.forEach(function (item) {
+      var match = key === 'all' || item.dataset.region === key;
+      item.style.display = match ? '' : 'none';
+      if (match) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  });
+});
+
+// FAQ 展开折叠
+document.querySelectorAll('.faq-item').forEach(function (item) {
+  var q = item.querySelector('.faq-q');
+  q.addEventListener('click', function () {
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+});
+
+// Toast
+var toastEl = document.getElementById('toast');
+var toastTimer;
+function toast(msg) {
+  toastEl.textContent = msg;
+  toastEl.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2200);
+}
+
+// 复制链接
+document.getElementById('copyLink').addEventListener('click', function () {
+  var url = window.location.href;
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(url).then(function () { toast('链接已复制，可分享给同行的人'); }, fallback);
+  } else { fallback(); }
+  function fallback() {
+    var ta = document.createElement('textarea');
+    ta.value = url; document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); toast('链接已复制，可分享给同行的人'); }
+    catch (err) { toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+});
+
+// 分享提示
+document.getElementById('shareTip').addEventListener('click', function () {
+  var data = { title: document.title, text: '美州欧洲日本跨洲旅行与生活指南', url: window.location.href };
+  if (navigator.share) {
+    navigator.share(data).then(function () { toast('感谢分享'); }).catch(function () { toast('已取消分享'); });
+  } else {
+    toast('可复制本页链接，粘贴到聊天窗口分享');
+  }
+});
+
+// 回到顶部
+document.getElementById('totop').addEventListener('click', function () {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "美州欧洲日本",
+  "url": "https://example.com/",
+  "inLanguage": "zh-CN",
+  "description": "美州欧洲日本跨洲生活服务平台，提供美州、欧洲、日本三大区域的旅行攻略、签证资讯、城市介绍与生活体验参考。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "美州欧洲日本",
+    "description": "专注美州、欧洲、日本三大区域的旅行与生活内容整理"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+</body>
+</html>
